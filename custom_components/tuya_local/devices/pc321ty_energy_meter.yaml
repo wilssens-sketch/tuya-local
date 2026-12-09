@@ -40,7 +40,6 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: voltage
     translation_key: voltage_x
     translation_placeholders:
@@ -55,9 +54,7 @@ entities:
         mapping:
           - scale: 10
   - entity: sensor
-    category: diagnostic
     class: current
-    hidden: true
     translation_key: current_x
     translation_placeholders:
       x: A
@@ -71,9 +68,7 @@ entities:
         mapping:
           - scale: 1000
   - entity: sensor
-    category: diagnostic
     class: power
-    hidden: true
     translation_key: power_x
     translation_placeholders:
       x: A
@@ -85,9 +80,7 @@ entities:
         force: true
         class: measurement
   - entity: sensor
-    category: diagnostic
     class: power_factor
-    hidden: true
     name: Power factor A
     dps:
       - id: 104
@@ -97,9 +90,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: energy
-    hidden: true
     translation_key: energy_consumed_x
     translation_placeholders:
       x: A
@@ -112,9 +103,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: energy
-    hidden: true
     translation_key: energy_produced_x
     translation_placeholders:
       x: A
@@ -128,9 +117,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: voltage
-    hidden: true
     translation_key: voltage_x
     translation_placeholders:
       x: B
@@ -144,9 +131,7 @@ entities:
         mapping:
           - scale: 10
   - entity: sensor
-    category: diagnostic
     class: current
-    hidden: true
     translation_key: current_x
     translation_placeholders:
       x: B
@@ -160,9 +145,7 @@ entities:
         mapping:
           - scale: 1000
   - entity: sensor
-    category: diagnostic
     class: power
-    hidden: true
     translation_key: power_x
     translation_placeholders:
       x: B
@@ -174,9 +157,7 @@ entities:
         unit: W
         class: measurement
   - entity: sensor
-    category: diagnostic
     class: power_factor
-    hidden: true
     name: Power factor B
     dps:
       - id: 114
@@ -186,9 +167,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: energy
-    hidden: true
     translation_key: energy_consumed_x
     translation_placeholders:
       x: B
@@ -201,9 +180,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: energy
-    hidden: true
     translation_key: energy_produced_x
     translation_placeholders:
       x: B
@@ -217,9 +194,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: voltage
-    hidden: true
     translation_key: voltage_x
     translation_placeholders:
       x: C
@@ -233,9 +208,7 @@ entities:
         mapping:
           - scale: 10
   - entity: sensor
-    category: diagnostic
     class: current
-    hidden: true
     translation_key: current_x
     translation_placeholders:
       x: C
@@ -249,9 +222,7 @@ entities:
         mapping:
           - scale: 1000
   - entity: sensor
-    category: diagnostic
     class: power
-    hidden: true
     translation_key: power_x
     translation_placeholders:
       x: C
@@ -263,9 +234,7 @@ entities:
         class: measurement
         unit: W
   - entity: sensor
-    category: diagnostic
     class: power_factor
-    hidden: true
     name: Power factor C
     dps:
       - id: 124
@@ -275,9 +244,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: energy
-    hidden: true
     translation_key: energy_consumed_x
     translation_placeholders:
       x: C
@@ -290,9 +257,7 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: energy
-    hidden: true
     translation_key: energy_produced_x
     translation_placeholders:
       x: C
@@ -306,7 +271,6 @@ entities:
         mapping:
           - scale: 100
   - entity: sensor
-    category: diagnostic
     class: current
     dps:
       - id: 132
@@ -318,7 +282,6 @@ entities:
         mapping:
           - scale: 1000
   - entity: sensor
-    category: diagnostic
     class: power
     dps:
       - id: 133
@@ -328,7 +291,6 @@ entities:
         force: true
         class: measurement
   - entity: sensor
-    category: diagnostic
     class: frequency
     dps:
       - id: 135
@@ -337,7 +299,6 @@ entities:
         unit: Hz
         class: measurement
   - entity: sensor
-    category: diagnostic
     class: temperature
     dps:
       - id: 136
