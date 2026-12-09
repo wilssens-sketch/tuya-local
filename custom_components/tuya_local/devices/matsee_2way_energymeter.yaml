@@ -30,6 +30,7 @@ entities:
         hidden: true
         mapping:
           - scale: 100
+
   - entity: sensor
     translation_key: energy_produced
     class: energy
@@ -51,12 +52,12 @@ entities:
         hidden: true
         mapping:
           - scale: 100
+
   - entity: sensor
     translation_key: power_x
     translation_placeholders:
       x: A
     class: power
-    category: diagnostic
     dps:
       - id: 101
         type: integer
@@ -78,12 +79,12 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     translation_key: power_x
     translation_placeholders:
       x: B
     class: power
-    category: diagnostic
     dps:
       - id: 105
         type: integer
@@ -105,12 +106,12 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     translation_key: energy_consumed_x
     translation_placeholders:
       x: A
     class: energy
-    category: diagnostic
     dps:
       - id: 106
         type: integer
@@ -124,12 +125,12 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     translation_key: energy_produced_x
     translation_placeholders:
       x: A
     class: energy
-    category: diagnostic
     dps:
       - id: 107
         type: integer
@@ -143,12 +144,12 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     translation_key: energy_consumed_x
     translation_placeholders:
       x: B
     class: energy
-    category: diagnostic
     dps:
       - id: 108
         type: integer
@@ -162,12 +163,12 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     translation_key: energy_produced_x
     translation_placeholders:
       x: B
     class: energy
-    category: diagnostic
     dps:
       - id: 109
         type: integer
@@ -181,19 +182,19 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     name: Power factor A
     class: power_factor
-    category: diagnostic
     dps:
       - id: 110
         type: integer
         name: sensor
         unit: "%"
         class: measurement
+
   - entity: sensor
     class: frequency
-    category: diagnostic
     dps:
       - id: 111
         type: integer
@@ -207,9 +208,9 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     class: voltage
-    category: diagnostic
     dps:
       - id: 112
         type: integer
@@ -223,12 +224,12 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     translation_key: current_x
     translation_placeholders:
       x: A
     class: current
-    category: diagnostic
     dps:
       - id: 113
         type: integer
@@ -250,12 +251,12 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     translation_key: current_x
     translation_placeholders:
       x: B
     class: current
-    category: diagnostic
     dps:
       - id: 114
         type: integer
@@ -277,10 +278,10 @@ entities:
         name: calibration
         mapping:
           - scale: 1000
+
   - entity: sensor
     name: Total power
     class: power
-    category: diagnostic
     dps:
       - id: 115
         type: integer
@@ -289,16 +290,17 @@ entities:
         class: measurement
         mapping:
           - scale: 10
+
   - entity: sensor
     name: Power factor B
     class: power_factor
-    category: diagnostic
     dps:
       - id: 121
         type: integer
         name: sensor
         unit: "%"
         class: measurement
+
   - entity: number
     name: Reporting rate
     category: config
